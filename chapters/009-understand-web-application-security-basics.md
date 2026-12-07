@@ -48,21 +48,14 @@ Treat data from forms, URLs, files, browser storage, and external services as un
 Inspect sample URL strings locally and flag non-HTTPS schemes. This script does not make a network request.
 
 ```python
-from urllib.parse import urlsplit
+samples = [("https", "portal.example"), ("http", "portal.example"), ("javascript", "")]
 
-samples = [
-    "https://portal.example/account",
-    "http://portal.example/sign-in",
-    "javascript:alert(1)",
-]
-
-for value in samples:
-    parsed = urlsplit(value)
-    safe_scheme = parsed.scheme == "https" and bool(parsed.netloc)
-    print(f"{value}: {'HTTPS URL' if safe_scheme else 'review before use'}")
+for scheme, host in samples:
+    safe_scheme = scheme == "https" and bool(host)
+    print(f"{scheme}: {'secure transport selected' if safe_scheme else 'review before use'}")
 ```
 
-Only the first value passes this narrow scheme check. This does not establish that the destination is trustworthy or that its certificate and application are safe.
+Only the first tuple passes this narrow scheme check. This does not establish that a destination is trustworthy or that its certificate and application are safe.
 
 ## Check your understanding
 
