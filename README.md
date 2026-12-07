@@ -2,7 +2,7 @@
 
 A beginner-friendly cybersecurity learning path with original explanations, practical examples, solved exercises, and defensive coding challenges. It starts with security principles and networking, then covers applications, accounts, security operations, and incident response.
 
-The course contains 28 chapters. Each chapter has a learning goal, beginner-level explanations, solved questions, and a solved coding or defensive practice challenge.
+The course contains 29 chapters. Each chapter has a learning goal, beginner-level explanations, solved questions, and a solved coding or defensive practice challenge.
 
 ## Who these notes are for
 
@@ -27,6 +27,7 @@ Security testing must be limited to systems you own or systems for which you hav
 | Applications and exposure | 009-013, 027-028 | Web application basics, safe asset mapping, attack patterns, application defenses, secure development, cloud security, and Wi-Fi security |
 | Identity and endpoint protection | 014-015, 024-026 | Passwords, identity lifecycle, access control, cryptography, endpoint security, and authorized testing boundaries |
 | Operations and response | 016-017 | Monitoring, alert triage, evidence handling, and incident response |
+| Data protection and resilience | 029 | Data handling, backups, recovery objectives, and continuity planning |
 | Review and planning | 018-021 | Exam questions, scenario practice, syllabus, and study plan |
 
 ## Chapters
@@ -59,10 +60,11 @@ Security testing must be limited to systems you own or systems for which you hav
 26. [Chapter 026 - Secure Endpoints and Operating Systems](chapters/026-secure-endpoints-and-operating-systems.md)
 27. [Chapter 027 - Build Software Securely](chapters/027-build-software-securely.md)
 28. [Chapter 028 - Secure Cloud Services](chapters/028-secure-cloud-services.md)
+29. [Chapter 029 - Protect Data and Plan Recovery](chapters/029-protect-data-and-plan-recovery.md)
 
 ## Learning outcomes
 
-After studying these notes, you should be able to explain core security goals and risk terms, describe basic network and web application behavior, recognize common threat patterns, apply safer account habits, understand defensive monitoring and response, explain why security testing requires explicit authorization, describe how governance assigns ownership and guides risk decisions, follow a basic asset and vulnerability remediation cycle, explain the identity lifecycle and access-control basics, distinguish encryption, hashing, signatures, and certificates, describe a basic endpoint hardening and reporting process, explain secure development and dependency review basics, and identify key cloud security responsibilities.
+After studying these notes, you should be able to explain core security goals and risk terms, describe basic network and web application behavior, recognize common threat patterns, apply safer account habits, understand defensive monitoring and response, explain why security testing requires explicit authorization, describe how governance assigns ownership and guides risk decisions, follow a basic asset and vulnerability remediation cycle, explain the identity lifecycle and access-control basics, distinguish encryption, hashing, signatures, and certificates, describe a basic endpoint hardening and reporting process, explain secure development and dependency review basics, identify key cloud security responsibilities, and explain data handling and recovery objectives.
 
 Completing these notes does not certify professional skill or grant permission to test systems. Continue with supervised practice, current organizational procedures, and careful review of the systems you are responsible for.
 
