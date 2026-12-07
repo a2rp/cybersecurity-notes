@@ -22,7 +22,7 @@ Security testing must be limited to systems you own or systems for which you hav
 
 | Stage | Chapters | Focus |
 | --- | --- | --- |
-| Orientation and risk | 001-004, 022 | Security goals, cybercrime, financial impact, safe understanding of hidden services, and governance |
+| Orientation and risk | 001-004, 022-023 | Security goals, cybercrime, financial impact, safe understanding of hidden services, governance, and vulnerability management |
 | Network foundations | 005-008 | Network components, layers, transport, ports, and firewalls |
 | Applications and exposure | 009-013 | Web application basics, safe asset mapping, attack patterns, application defenses, and Wi-Fi security |
 | Identity and assessment | 014-015 | Passwords, account protections, and authorized testing boundaries |
@@ -53,10 +53,11 @@ Security testing must be limited to systems you own or systems for which you hav
 20. [Chapter 020 - Follow the Cybersecurity Syllabus](chapters/020-follow-the-cybersecurity-syllabus.md)
 21. [Chapter 021 - Follow a Beginner Cybersecurity Study Plan](chapters/021-follow-a-beginner-cybersecurity-study-plan.md)
 22. [Chapter 022 - Govern Cybersecurity Risk and Policy](chapters/022-govern-cybersecurity-risk-and-policy.md)
+23. [Chapter 023 - Manage Assets, Vulnerabilities, and Patches](chapters/023-manage-assets-vulnerabilities-and-patches.md)
 
 ## Learning outcomes
 
-After studying these notes, you should be able to explain core security goals and risk terms, describe basic network and web application behavior, recognize common threat patterns, apply safer account habits, understand defensive monitoring and response, explain why security testing requires explicit authorization, and describe how governance assigns ownership and guides risk decisions.
+After studying these notes, you should be able to explain core security goals and risk terms, describe basic network and web application behavior, recognize common threat patterns, apply safer account habits, understand defensive monitoring and response, explain why security testing requires explicit authorization, describe how governance assigns ownership and guides risk decisions, and follow a basic asset and vulnerability remediation cycle.
 
 Completing these notes does not certify professional skill or grant permission to test systems. Continue with supervised practice, current organizational procedures, and careful review of the systems you are responsible for.
 
