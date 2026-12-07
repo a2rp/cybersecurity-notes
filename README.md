@@ -2,7 +2,7 @@
 
 A beginner-friendly cybersecurity learning path with original explanations, practical examples, solved exercises, and defensive coding challenges. It starts with security principles and networking, then covers applications, accounts, security operations, and incident response.
 
-The course contains 22 chapters. Each chapter has a learning goal, beginner-level explanations, solved questions, and a solved coding or defensive practice challenge.
+The course contains 24 chapters. Each chapter has a learning goal, beginner-level explanations, solved questions, and a solved coding or defensive practice challenge.
 
 ## Who these notes are for
 
@@ -25,7 +25,7 @@ Security testing must be limited to systems you own or systems for which you hav
 | Orientation and risk | 001-004, 022-023 | Security goals, cybercrime, financial impact, safe understanding of hidden services, governance, and vulnerability management |
 | Network foundations | 005-008 | Network components, layers, transport, ports, and firewalls |
 | Applications and exposure | 009-013 | Web application basics, safe asset mapping, attack patterns, application defenses, and Wi-Fi security |
-| Identity and assessment | 014-015 | Passwords, account protections, and authorized testing boundaries |
+| Identity and assessment | 014-015, 024 | Passwords, account protections, identity lifecycle, access control, and authorized testing boundaries |
 | Operations and response | 016-017 | Monitoring, alert triage, evidence handling, and incident response |
 | Review and planning | 018-021 | Exam questions, scenario practice, syllabus, and study plan |
 
@@ -54,10 +54,11 @@ Security testing must be limited to systems you own or systems for which you hav
 21. [Chapter 021 - Follow a Beginner Cybersecurity Study Plan](chapters/021-follow-a-beginner-cybersecurity-study-plan.md)
 22. [Chapter 022 - Govern Cybersecurity Risk and Policy](chapters/022-govern-cybersecurity-risk-and-policy.md)
 23. [Chapter 023 - Manage Assets, Vulnerabilities, and Patches](chapters/023-manage-assets-vulnerabilities-and-patches.md)
+24. [Chapter 024 - Manage Identity and Access](chapters/024-manage-identity-and-access.md)
 
 ## Learning outcomes
 
-After studying these notes, you should be able to explain core security goals and risk terms, describe basic network and web application behavior, recognize common threat patterns, apply safer account habits, understand defensive monitoring and response, explain why security testing requires explicit authorization, describe how governance assigns ownership and guides risk decisions, and follow a basic asset and vulnerability remediation cycle.
+After studying these notes, you should be able to explain core security goals and risk terms, describe basic network and web application behavior, recognize common threat patterns, apply safer account habits, understand defensive monitoring and response, explain why security testing requires explicit authorization, describe how governance assigns ownership and guides risk decisions, follow a basic asset and vulnerability remediation cycle, and explain the identity lifecycle and access-control basics.
 
 Completing these notes does not certify professional skill or grant permission to test systems. Continue with supervised practice, current organizational procedures, and careful review of the systems you are responsible for.
 
