@@ -101,3 +101,7 @@ The first two records have the required fields. The third is missing a collector
 ## Check your understanding
 
 Evidence handling depends on authority, minimization, preservation, controlled access, accurate notes, and a traceable chain of custody. Keep observations separate from conclusions and follow the incident lead's instructions when containment or safety requires a change.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [NIST incident response guidance](https://csrc.nist.gov/pubs/sp/800/61/r2/final); [SWGDE resources](https://www.swgde.org/documents/)

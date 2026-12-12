@@ -127,3 +127,7 @@ The calendar has the listed fields and a tested restore. The order service needs
 ## Check your understanding
 
 Protect data throughout its lifecycle, minimize unnecessary copies, and choose controls based on sensitivity and purpose. Define recovery objectives with service owners, protect backups from production compromise, test restoration, and rehearse how people will continue essential work.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA #StopRansomware Guide](https://www.cisa.gov/stopransomware/ransomware-guide)

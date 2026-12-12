@@ -97,3 +97,7 @@ The bank change and password reset prompt are flagged for independent verificati
 ## Check your understanding
 
 Social engineering targets decisions as well as technology. Pause when a request is unexpected, urgent, secret, or asks for credentials, money, or approval. Verify using an independently known path, follow approval procedures, and report mistakes promptly.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA Secure Our World](https://www.cisa.gov/secure-our-world)

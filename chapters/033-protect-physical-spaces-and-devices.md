@@ -91,3 +91,7 @@ The server closet passes the sample checks. The records room needs an owner and 
 ## Check your understanding
 
 Physical safeguards protect rooms, people, equipment, and records from unauthorized access and disruption. Use controlled entry, visitor procedures, secure device habits, safe media handling, and environmental planning, then report concerns promptly through the approved process.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

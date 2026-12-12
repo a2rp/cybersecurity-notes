@@ -133,3 +133,7 @@ The first record is complete for the fields in this simple example. The second n
 ## Check your understanding
 
 Build security into requirements, design, code, testing, release, and maintenance. Map data flows and trust boundaries, enforce permissions in trusted services, protect secrets, review dependencies, and test denial cases as carefully as successful ones.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/); [NIST Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final)

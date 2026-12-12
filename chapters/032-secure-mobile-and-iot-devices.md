@@ -86,3 +86,7 @@ The tablet passes the sample checks. The camera needs an owner, a support decisi
 ## Check your understanding
 
 Protect mobile and IoT devices by knowing what they are, who owns them, what they connect to, and how they will be updated, monitored, and retired. Limit permissions and network pathways, and treat unsupported devices as risks that need an owner and a dated plan.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity); [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)

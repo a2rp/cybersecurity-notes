@@ -131,3 +131,7 @@ The public site passes these sample checks because its public purpose is approve
 ## Check your understanding
 
 Cloud security depends on clear responsibility, protected identities, narrow permissions, intentional exposure, safe data settings, useful logs, and tested recovery. Confirm the customer and provider responsibilities for every service instead of assuming the provider handles all security work.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA Cloud Security Technical Reference Architecture](https://www.cisa.gov/resources-tools/resources/cloud-security-technical-reference-architecture)

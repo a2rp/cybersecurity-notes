@@ -111,3 +111,7 @@ The decisions are allow, deny, and deny. A real policy needs carefully defined i
 ## Check your understanding
 
 Secure architecture maps identities, systems, data, flows, and trust boundaries before controls are chosen. Zero-trust principles verify access explicitly, limit permissions, and assume safeguards can fail. Apply them alongside segmentation, endpoint protection, application checks, monitoring, and recovery planning.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/); [NIST Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final)

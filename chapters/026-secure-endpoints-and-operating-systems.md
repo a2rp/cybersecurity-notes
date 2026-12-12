@@ -106,3 +106,7 @@ The report identifies `updates_current` as the failed control. This checklist is
 ## Check your understanding
 
 Protect endpoints with supported software, updates, secure settings, limited privileges, monitoring, and recovery planning. If a device may be compromised, report it and follow the authorized incident process rather than improvising cleanup.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity); [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
