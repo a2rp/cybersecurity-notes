@@ -52,3 +52,7 @@ The first two events map to relevant defensive checks. The unknown event receive
 ## Check your understanding
 
 Recognize network attack patterns at a conceptual level, then connect them to prevention, detection, and recovery. Investigate signals with context and use authorized response procedures.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

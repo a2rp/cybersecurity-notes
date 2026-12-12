@@ -70,3 +70,7 @@ The result contains only the matching fictional row. The value is passed separat
 ## Check your understanding
 
 Protect web applications by enforcing authorization on the server, separating data from commands, encoding output for its context, protecting state-changing requests, and maintaining dependencies and configuration.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [OWASP Top 10](https://owasp.org/www-project-top-ten/); [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/)

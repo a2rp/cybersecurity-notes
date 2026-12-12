@@ -116,3 +116,7 @@ The first result is `True` and the second is `False`. Real applications should u
 ## Check your understanding
 
 Encryption protects confidentiality, hashes summarize data, MACs authenticate with a shared secret, signatures are verified with a public key, and certificates help establish trust in public keys. Secure systems also need careful key storage, access control, rotation, revocation, and recovery.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

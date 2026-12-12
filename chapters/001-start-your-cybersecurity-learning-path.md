@@ -74,3 +74,7 @@ The shared admin account scores 15 and is high priority. The laptop scores 6 and
 ## Check your understanding
 
 Security starts with protecting important assets and reducing risk. Learn the concepts first, practice only in authorized environments, and use confidentiality, integrity, and availability to explain why a control matters.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

@@ -63,3 +63,7 @@ The public administration rule is flagged for restriction, and the unneeded data
 ## Check your understanding
 
 TCP and UDP provide different transport behavior. Ports direct traffic to services, but the number alone does not establish trust. Minimize exposed services and protect administration with identity checks, encryption, and limited network access.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

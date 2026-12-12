@@ -57,3 +57,7 @@ The first two scenarios produce their specific action; the unknown case uses the
 ## Check your understanding
 
 Good security decisions preserve evidence, verify identity and scope, limit unnecessary access, and use approved escalation paths. Avoid improvising tests or sharing sensitive material widely.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

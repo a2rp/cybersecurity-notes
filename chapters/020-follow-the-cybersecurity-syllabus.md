@@ -66,3 +66,7 @@ The sample reports two reviewed topics out of four. Change each value as you stu
 ## Check your understanding
 
 The syllabus starts with principles and infrastructure, then applies them to applications, identity, monitoring, and response. Use the outcomes to find gaps and the review chapters to practice safe decision-making.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

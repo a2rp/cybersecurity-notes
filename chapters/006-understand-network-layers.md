@@ -71,3 +71,7 @@ The output walks from the outer link label inward to the application message. Th
 ## Check your understanding
 
 Layers separate physical delivery, local-link delivery, routing, transport, and application behavior. Use the model to locate a security question, then choose controls across the relevant layers.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

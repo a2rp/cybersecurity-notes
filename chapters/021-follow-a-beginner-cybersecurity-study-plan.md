@@ -59,3 +59,7 @@ The program prints a four-week checklist. Mark a week complete only after review
 ## Check your understanding
 
 Consistency matters more than speed. Study concepts, practice with fictional examples, review your own explanations, and keep all hands-on security work inside an authorized and isolated scope.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

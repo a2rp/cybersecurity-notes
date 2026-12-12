@@ -64,3 +64,7 @@ The mock account `learner-a` is flagged with three failures. A threshold alert i
 ## Check your understanding
 
 Security operations turn telemetry into prioritized human decisions. Maintain trustworthy logs, minimize sensitive collection, tune alerts, and follow playbooks while checking each event's context.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

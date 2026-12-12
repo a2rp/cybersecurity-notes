@@ -60,3 +60,7 @@ Only the first tuple passes this narrow scheme check. This does not establish th
 ## Check your understanding
 
 Web security depends on server-side identity and permission checks, safe handling of untrusted data, protected sessions, and maintained dependencies. Treat the browser as a client, not as a trusted enforcement point.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [OWASP Top 10](https://owasp.org/www-project-top-ten/); [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/)

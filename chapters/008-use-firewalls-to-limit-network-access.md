@@ -67,3 +67,7 @@ The public web request and the approved management-network request are allowed. 
 ## Check your understanding
 
 Firewalls reduce reachable paths by enforcing explicit rules. Keep rules narrow, review both ingress and egress, monitor meaningful events, and combine network controls with secure systems and applications.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

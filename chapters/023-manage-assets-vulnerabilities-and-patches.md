@@ -136,3 +136,7 @@ The shop server scores 27, the file service scores 12, and the isolated test lap
 ## Check your understanding
 
 Asset and vulnerability management is a continuing loop: know what exists, verify possible weaknesses, prioritize in context, assign accountable owners, make approved changes, and confirm the result. Keep exceptions temporary and documented, and include unsupported assets in the plan.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

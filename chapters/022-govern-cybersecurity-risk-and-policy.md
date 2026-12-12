@@ -161,3 +161,7 @@ The output ranks the shared administrator account first with a score of 15, the 
 ## Check your understanding
 
 Governance sets security direction, clarifies responsibility, and connects risk decisions to the organization's goals. Use clear risk statements, give each risk an owner, select a documented response, and review decisions when conditions change. Policies provide expectations, while standards and procedures turn those expectations into repeatable work.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

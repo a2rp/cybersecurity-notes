@@ -63,3 +63,7 @@ The two high-severity reports are routed for urgent human review. This is only a
 ## Check your understanding
 
 Cybercrime can target people, money, services, or data. Recognize suspicious behavior, verify through a trusted channel, preserve useful evidence, and report it without attempting retaliation or unauthorized investigation.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

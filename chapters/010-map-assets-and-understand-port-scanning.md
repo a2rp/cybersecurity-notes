@@ -65,3 +65,7 @@ The mock web host has unexpected port 8080 and is flagged for owner review. The 
 ## Check your understanding
 
 Asset mapping supports defensive decisions, while scanning is an active test with operational and legal boundaries. Confirm scope before testing, interpret results cautiously, and route unexpected services to their owners for review.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

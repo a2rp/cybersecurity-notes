@@ -53,3 +53,7 @@ The program reports only whether the length threshold is met. It cannot detect r
 ## Check your understanding
 
 Use long, unique credentials, store them with a password manager, add multifactor authentication, and secure recovery paths. Applications should use password-specific hashing and careful rate limits rather than storing readable secrets.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA Secure Our World](https://www.cisa.gov/secure-our-world); [NIST Digital Identity Guidelines](https://pages.nist.gov/800-63-4/)

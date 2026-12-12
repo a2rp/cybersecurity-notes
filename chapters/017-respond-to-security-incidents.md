@@ -56,3 +56,7 @@ The output lists the alert first, then notification, then account disabling. A t
 ## Check your understanding
 
 Respond through a prepared and documented process. Triage carefully, contain with awareness of business impact, preserve evidence, communicate verified facts, and review the response afterward.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [NIST incident response guidance](https://csrc.nist.gov/pubs/sp/800/61/r2/final); [CISA incident response](https://www.cisa.gov/topics/cyber-threats-and-advisories/incident-response)

@@ -62,3 +62,7 @@ The first address is within the example range and the second is out of scope. A 
 ## Check your understanding
 
 Penetration testing is legitimate only when it is authorized and bounded. Agree on scope and stop conditions before work, minimize impact and data access, and provide a clear report that helps the owner fix and verify issues.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

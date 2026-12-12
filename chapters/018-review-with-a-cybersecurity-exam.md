@@ -59,3 +59,7 @@ The sample answers all four questions correctly, so the output is `Score: 4/4`. 
 - I know the basic steps for reporting and responding to an incident.
 
 If one item is unclear, revisit its chapter and write a short example in your own words.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

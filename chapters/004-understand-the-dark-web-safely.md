@@ -61,3 +61,7 @@ Report A is sent for verification. Report B receives urgent review because it is
 ## Check your understanding
 
 The dark web is a part of the internet reached through specialized privacy systems. Study the concept without visiting illegal services or interacting with unknown actors. Defenders should verify exposure through approved channels and protect identities and credentials.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [OWASP Top 10](https://owasp.org/www-project-top-ten/); [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/)

@@ -72,3 +72,7 @@ The estimate is $1,530 in staff time, $2,400 in recovery support, and $900 in lo
 ## Check your understanding
 
 Incident costs can affect technology, operations, customers, and trust. Estimate them transparently, state assumptions, and pair prevention with detection and recovery planning.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [NIST incident response guidance](https://csrc.nist.gov/pubs/sp/800/61/r2/final); [CISA incident response](https://www.cisa.gov/topics/cyber-threats-and-advisories/incident-response)

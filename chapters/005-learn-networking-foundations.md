@@ -57,3 +57,7 @@ The first and third addresses are private-use ranges. The public resolver addres
 ## Check your understanding
 
 Networking concepts explain how devices are named, addressed, connected, and separated. Learn the normal path of traffic before studying security controls, and remember that encryption protects content while segmentation limits reachability.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

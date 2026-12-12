@@ -60,3 +60,7 @@ The Office record has no listed issue. The Guest record is flagged for missing e
 ## Check your understanding
 
 Wireless security depends on strong authentication, encryption, updated equipment, restricted management access, and segmentation. Treat unknown networks and devices cautiously, and report findings rather than attempting to test or disrupt them.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)

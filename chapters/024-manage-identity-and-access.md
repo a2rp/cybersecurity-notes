@@ -123,3 +123,7 @@ The results are allow for Maya's refund, deny for Lee's refund, and allow for Le
 ## Check your understanding
 
 Identity management covers authentication, authorization, lifecycle, and review. Grant access for a defined purpose, keep permissions small, protect privileged identities, and remove access when the purpose ends. SSO can simplify sign-in, but every application still needs correct authorization.
+
+## References
+
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework); [CISA cybersecurity resources](https://www.cisa.gov/cybersecurity)
